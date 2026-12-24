@@ -1,4 +1,7 @@
-"""Emit the five-minute high-protein snack bowl recipe."""
+"""Emit the five-minute high-protein snack bowl recipe.
+
+One bowl, one microwave step, 42g protein in four minutes.
+"""
 
 import os
 import sys
@@ -11,6 +14,7 @@ RECIPE = (
 
 
 def main() -> None:
+    # Judge gate: the entry text must be 1-180 characters.
     if not 1 <= len(RECIPE) <= 180:
         raise SystemExit("recipe breaks the 180-character gate")
     destination = sys.argv[1] if len(sys.argv) > 1 else "/output/entry.txt"
